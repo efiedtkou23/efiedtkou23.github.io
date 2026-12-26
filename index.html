@@ -89,8 +89,8 @@
       <h2>PROJECTS</h2>
       <article>
         <h3>Personal Website (fiedtkou.com)</h3>
-        <p class="tech">Technologies: Docker, Nginx, WordPress, Cloudflare, Ubuntu, Avada Website Builder</p>
-        <p>Built and deployed a fully containerized WordPress portfolio website on an Ubuntu-based DigitalOcean droplet using Docker Compose. Configured multi-container orchestration with isolated volumes and a custom Nginx reverse proxy to serve HTTPS traffic via Let’s Encrypt and Cloudflare DNS. Implemented daily cron-based backups and DNS management through Namecheap and Cloudflare API integration.</p>
+        <p class="tech">Technologies: GitHub Pages, HTML/CSS, Git, Cloudflare DNS, Docker, Nginx, WordPress, Proxmox, Ubuntu</p>
+        <p>Took this site through three generations of hosting. Built it as a containerized WordPress site on an Ubuntu-based DigitalOcean droplet, using Docker Compose, a custom Nginx reverse proxy, and Let’s Encrypt certificates. Moved it to a self-hosted virtual machine on my Proxmox homelab, on its own isolated network segment and published through a Cloudflare Tunnel so that no web ports were open to the internet. Then migrated it from the homelab to GitHub Pages, replacing WordPress with a static HTML and CSS site that is version-controlled in Git and publishes on every commit. Cut the domain over in Cloudflare DNS with email records kept intact, domain ownership verified, and HTTPS on the new host. The result has no server, database, or plugins to patch.</p>
       </article>
       <article>
         <h3>SOP Migration – MRI Software Internship</h3>
